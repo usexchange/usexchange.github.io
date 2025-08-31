@@ -1,0 +1,362 @@
+// Language translations
+const translations = {
+    en: {
+        'lang-english': 'English',
+        'lang-spanish': 'Español',
+        'lang-portuguese': 'Português',
+        'site-title': 'US Student Exchange Program',
+        'nav-about': 'About Program',
+        'nav-apply': 'How to Apply',
+        'nav-contact': 'Contact',
+        'hero-title': 'Discover America Through Education',
+        'hero-subtitle': 'Join our prestigious student exchange program and experience world-class education in the United States',
+        'hero-cta': 'Apply Now',
+        'about-title': 'About the Program',
+        'about-subtitle': 'Excellence in International Education',
+        'about-text1': 'Our student exchange program has been facilitating international educational experiences for over two decades. We partner with accredited institutions across the United States to provide students with transformative academic and cultural experiences.',
+        'about-text2': 'Students participating in our program gain access to world-renowned educational facilities, innovative teaching methods, and diverse academic opportunities that prepare them for global careers and leadership roles.',
+        'feature1-title': 'Academic Excellence',
+        'feature1-text': 'Access to top-tier universities and educational programs',
+        'feature2-title': 'Cultural Immersion',
+        'feature2-text': 'Complete cultural integration with American families and communities',
+        'feature3-title': 'Full Support',
+        'feature3-text': 'Comprehensive support throughout your educational journey',
+        'image-placeholder1': 'Students in classroom environment',
+        'apply-title': 'How to Apply',
+        'apply-subtitle': 'Application Process',
+        'step1-title': 'Complete Application',
+        'step1-text': 'Fill out our comprehensive application form with all required information',
+        'step2-title': 'Submit Documents',
+        'step2-text': 'Provide academic transcripts, recommendation letters, and supporting documents',
+        'step3-title': 'Interview Process',
+        'step3-text': 'Participate in our comprehensive evaluation and interview process',
+        'apply-button': 'Start Your Application',
+        'image-placeholder2': 'Educational excellence and opportunities',
+        'form-title': 'Student Exchange Application',
+        'form-name': 'Full Name *',
+        'form-email': 'Email Address *',
+        'form-phone': 'Phone Number *',
+        'form-birth': 'Date of Birth *',
+        'form-nationality': 'Nationality *',
+        'form-select': 'Select your nationality',
+        'form-education': 'Current Education Level *',
+        'form-select-education': 'Select education level',
+        'form-highschool': 'High School',
+        'form-undergraduate': 'Undergraduate',
+        'form-graduate': 'Graduate',
+        'form-program': 'Preferred Program *',
+        'form-select-program': 'Select program type',
+        'form-academic-year': 'Full Academic Year',
+        'form-semester': 'One Semester',
+        'form-summer': 'Summer Program',
+        'form-english': 'English Proficiency Level *',
+        'form-select-english': 'Select proficiency level',
+        'form-beginner': 'Beginner',
+        'form-intermediate': 'Intermediate',
+        'form-advanced': 'Advanced',
+        'form-fluent': 'Fluent',
+        'form-motivation': 'Why do you want to participate in this program? *',
+        'form-cancel': 'Cancel',
+        'form-submit': 'Submit Application',
+        'contact-title': 'Contact Us',
+        'contact-subtitle': 'Get in Touch',
+        'contact-text': 'For questions about our program, application process, or any other inquiries, please don\'t hesitate to contact us.',
+        'contact-email-title': 'Official Email',
+        'contact-hours-title': 'Response Time',
+        'contact-hours-text': 'We respond to all inquiries within 48 hours',
+        'contact-secure-title': 'Secure Communication',
+        'contact-secure-text': 'All communications are handled with strict confidentiality',
+        'image-placeholder3': 'Professional communication and support',
+        'footer-title': 'US Student Exchange Program',
+        'footer-description': 'Providing quality international educational experiences since 2000',
+        'footer-contact-title': 'Contact Information',
+        'footer-response-time': 'Response time: Within 48 hours',
+        'footer-program-title': 'Program Information',
+        'footer-accredited': 'Accredited by US Department of Education',
+        'footer-established': 'Established: 2000',
+        'footer-copyright': '© 2025 US Student Exchange Program. All rights reserved.'
+    },
+    es: {
+        'lang-english': 'English',
+        'lang-spanish': 'Español',
+        'lang-portuguese': 'Português',
+        'site-title': 'Programa de Intercambio Estudiantil EE.UU.',
+        'nav-about': 'Sobre el Programa',
+        'nav-apply': 'Cómo Aplicar',
+        'nav-contact': 'Contacto',
+        'hero-title': 'Descubre América a Través de la Educación',
+        'hero-subtitle': 'Únete a nuestro prestigioso programa de intercambio estudiantil y experimenta educación de clase mundial en Estados Unidos',
+        'hero-cta': 'Aplicar Ahora',
+        'about-title': 'Sobre el Programa',
+        'about-subtitle': 'Excelencia en Educación Internacional',
+        'about-text1': 'Nuestro programa de intercambio estudiantil ha estado facilitando experiencias educativas internacionales durante más de dos décadas. Nos asociamos con instituciones acreditadas en todo Estados Unidos para brindar a los estudiantes experiencias académicas y culturales transformadoras.',
+        'about-text2': 'Los estudiantes que participan en nuestro programa obtienen acceso a instalaciones educativas de renombre mundial, métodos de enseñanza innovadores y diversas oportunidades académicas que los preparan para carreras globales y roles de liderazgo.',
+        'feature1-title': 'Excelencia Académica',
+        'feature1-text': 'Acceso a universidades y programas educativos de primer nivel',
+        'feature2-title': 'Inmersión Cultural',
+        'feature2-text': 'Integración cultural completa con familias y comunidades estadounidenses',
+        'feature3-title': 'Apoyo Completo',
+        'feature3-text': 'Apoyo integral durante tu viaje educativo',
+        'image-placeholder1': 'Estudiantes en ambiente de aula',
+        'apply-title': 'Cómo Aplicar',
+        'apply-subtitle': 'Proceso de Aplicación',
+        'step1-title': 'Completar Aplicación',
+        'step1-text': 'Llena nuestro formulario de aplicación integral con toda la información requerida',
+        'step2-title': 'Enviar Documentos',
+        'step2-text': 'Proporciona transcripciones académicas, cartas de recomendación y documentos de apoyo',
+        'step3-title': 'Proceso de Entrevista',
+        'step3-text': 'Participa en nuestro proceso integral de evaluación y entrevista',
+        'apply-button': 'Comenzar tu Aplicación',
+        'image-placeholder2': 'Excelencia educativa y oportunidades',
+        'form-title': 'Aplicación de Intercambio Estudiantil',
+        'form-name': 'Nombre Completo *',
+        'form-email': 'Dirección de Email *',
+        'form-phone': 'Número de Teléfono *',
+        'form-birth': 'Fecha de Nacimiento *',
+        'form-nationality': 'Nacionalidad *',
+        'form-select': 'Selecciona tu nacionalidad',
+        'form-education': 'Nivel Educativo Actual *',
+        'form-select-education': 'Selecciona nivel educativo',
+        'form-highschool': 'Preparatoria',
+        'form-undergraduate': 'Licenciatura',
+        'form-graduate': 'Posgrado',
+        'form-program': 'Programa Preferido *',
+        'form-select-program': 'Selecciona tipo de programa',
+        'form-academic-year': 'Año Académico Completo',
+        'form-semester': 'Un Semestre',
+        'form-summer': 'Programa de Verano',
+        'form-english': 'Nivel de Competencia en Inglés *',
+        'form-select-english': 'Selecciona nivel de competencia',
+        'form-beginner': 'Principiante',
+        'form-intermediate': 'Intermedio',
+        'form-advanced': 'Avanzado',
+        'form-fluent': 'Fluido',
+        'form-motivation': '¿Por qué quieres participar en este programa? *',
+        'form-cancel': 'Cancelar',
+        'form-submit': 'Enviar Aplicación',
+        'contact-title': 'Contáctanos',
+        'contact-subtitle': 'Ponte en Contacto',
+        'contact-text': 'Para preguntas sobre nuestro programa, proceso de aplicación o cualquier otra consulta, no dudes en contactarnos.',
+        'contact-email-title': 'Email Oficial',
+        'contact-hours-title': 'Tiempo de Respuesta',
+        'contact-hours-text': 'Respondemos a todas las consultas dentro de 48 horas',
+        'contact-secure-title': 'Comunicación Segura',
+        'contact-secure-text': 'Todas las comunicaciones se manejan con estricta confidencialidad',
+        'image-placeholder3': 'Comunicación profesional y apoyo',
+        'footer-title': 'Programa de Intercambio Estudiantil EE.UU.',
+        'footer-description': 'Brindando experiencias educativas internacionales de calidad desde 2000',
+        'footer-contact-title': 'Información de Contacto',
+        'footer-response-time': 'Tiempo de respuesta: Dentro de 48 horas',
+        'footer-program-title': 'Información del Programa',
+        'footer-accredited': 'Acreditado por el Departamento de Educación de EE.UU.',
+        'footer-established': 'Establecido: 2000',
+        'footer-copyright': '© 2025 Programa de Intercambio Estudiantil EE.UU. Todos los derechos reservados.'
+    },
+    pt: {
+        'lang-english': 'English',
+        'lang-spanish': 'Español',
+        'lang-portuguese': 'Português',
+        'site-title': 'Programa de Intercâmbio Estudantil EUA',
+        'nav-about': 'Sobre o Programa',
+        'nav-apply': 'Como se Aplicar',
+        'nav-contact': 'Contato',
+        'hero-title': 'Descubra a América Através da Educação',
+        'hero-subtitle': 'Junte-se ao nosso prestigioso programa de intercâmbio estudantil e experimente educação de classe mundial nos Estados Unidos',
+        'hero-cta': 'Aplicar Agora',
+        'about-title': 'Sobre o Programa',
+        'about-subtitle': 'Excelência em Educação Internacional',
+        'about-text1': 'Nosso programa de intercâmbio estudantil tem facilitado experiências educacionais internacionais por mais de duas décadas. Fazemos parcerias com instituições credenciadas em todos os Estados Unidos para proporcionar aos estudantes experiências acadêmicas e culturais transformadoras.',
+        'about-text2': 'Estudantes participando do nosso programa ganham acesso a instalações educacionais de renome mundial, métodos de ensino inovadores e diversas oportunidades acadêmicas que os preparam para carreiras globais e papéis de liderança.',
+        'feature1-title': 'Excelência Acadêmica',
+        'feature1-text': 'Acesso a universidades e programas educacionais de primeira linha',
+        'feature2-title': 'Imersão Cultural',
+        'feature2-text': 'Integração cultural completa com famílias e comunidades americanas',
+        'feature3-title': 'Suporte Completo',
+        'feature3-text': 'Suporte abrangente durante toda sua jornada educacional',
+        'image-placeholder1': 'Estudantes em ambiente de sala de aula',
+        'apply-title': 'Como se Aplicar',
+        'apply-subtitle': 'Processo de Aplicação',
+        'step1-title': 'Completar Aplicação',
+        'step1-text': 'Preencha nosso formulário de aplicação abrangente com todas as informações necessárias',
+        'step2-title': 'Enviar Documentos',
+        'step2-text': 'Forneça históricos acadêmicos, cartas de recomendação e documentos de apoio',
+        'step3-title': 'Processo de Entrevista',
+        'step3-text': 'Participe do nosso processo abrangente de avaliação e entrevista',
+        'apply-button': 'Iniciar sua Aplicação',
+        'image-placeholder2': 'Excelência educacional e oportunidades',
+        'form-title': 'Aplicação de Intercâmbio Estudantil',
+        'form-name': 'Nome Completo *',
+        'form-email': 'Endereço de Email *',
+        'form-phone': 'Número de Telefone *',
+        'form-birth': 'Data de Nascimento *',
+        'form-nationality': 'Nacionalidade *',
+        'form-select': 'Selecione sua nacionalidade',
+        'form-education': 'Nível Educacional Atual *',
+        'form-select-education': 'Selecione nível educacional',
+        'form-highschool': 'Ensino Médio',
+        'form-undergraduate': 'Graduação',
+        'form-graduate': 'Pós-graduação',
+        'form-program': 'Programa Preferido *',
+        'form-select-program': 'Selecione tipo de programa',
+        'form-academic-year': 'Ano Acadêmico Completo',
+        'form-semester': 'Um Semestre',
+        'form-summer': 'Programa de Verão',
+        'form-english': 'Nível de Proficiência em Inglês *',
+        'form-select-english': 'Selecione nível de proficiência',
+        'form-beginner': 'Iniciante',
+        'form-intermediate': 'Intermediário',
+        'form-advanced': 'Avançado',
+        'form-fluent': 'Fluente',
+        'form-motivation': 'Por que você quer participar deste programa? *',
+        'form-cancel': 'Cancelar',
+        'form-submit': 'Enviar Aplicação',
+        'contact-title': 'Entre em Contato',
+        'contact-subtitle': 'Fale Conosco',
+        'contact-text': 'Para perguntas sobre nosso programa, processo de aplicação ou qualquer outra consulta, não hesite em nos contatar.',
+        'contact-email-title': 'Email Oficial',
+        'contact-hours-title': 'Tempo de Resposta',
+        'contact-hours-text': 'Respondemos a todas as consultas dentro de 48 horas',
+        'contact-secure-title': 'Comunicação Segura',
+        'contact-secure-text': 'Todas as comunicações são tratadas com estrita confidencialidade',
+        'image-placeholder3': 'Comunicação profissional e suporte',
+        'footer-title': 'Programa de Intercâmbio Estudantil EUA',
+        'footer-description': 'Fornecendo experiências educacionais internacionais de qualidade desde 2000',
+        'footer-contact-title': 'Informações de Contato',
+        'footer-response-time': 'Tempo de resposta: Dentro de 48 horas',
+        'footer-program-title': 'Informações do Programa',
+        'footer-accredited': 'Credenciado pelo Departamento de Educação dos EUA',
+        'footer-established': 'Estabelecido: 2000',
+        'footer-copyright': '© 2025 Programa de Intercâmbio Estudantil EUA. Todos os direitos reservados.'
+    }
+};
+
+let currentLanguage = 'en';
+
+// DOM Elements
+const languageButtons = document.querySelectorAll('.lang-btn');
+const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+const navLinks = document.querySelector('.nav-links');
+
+// Language switching functionality
+function switchLanguage(lang) {
+    currentLanguage = lang;
+    
+    // Update active language button
+    languageButtons.forEach(btn => {
+        btn.classList.remove('active');
+        if (btn.dataset.lang === lang) {
+            btn.classList.add('active');
+        }
+    });
+    
+    // Update all translatable elements
+    const elements = document.querySelectorAll('[data-key]');
+    elements.forEach(element => {
+        const key = element.dataset.key;
+        if (translations[lang] && translations[lang][key]) {
+            if (element.tagName === 'INPUT' && element.type === 'submit') {
+                element.value = translations[lang][key];
+            } else if (element.tagName === 'INPUT' && element.placeholder !== undefined) {
+                element.placeholder = translations[lang][key];
+            } else {
+                element.textContent = translations[lang][key];
+            }
+        }
+    });
+    
+    // Update document language attribute
+    document.documentElement.lang = lang;
+}
+
+// Initialize language switching
+languageButtons.forEach(button => {
+    button.addEventListener('click', () => {
+        const lang = button.dataset.lang;
+        switchLanguage(lang);
+    });
+});
+
+// Mobile menu functionality
+mobileMenuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+});
+
+// Close mobile menu when clicking on links
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+    });
+});
+
+
+// Smooth scrolling for navigation links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            const offsetTop = target.offsetTop - 100; // Account for fixed navbar
+            window.scrollTo({
+                top: offsetTop,
+                behavior: 'smooth'
+            });
+        }
+    });
+});
+
+
+// Initialize the application
+document.addEventListener('DOMContentLoaded', () => {
+    // Set initial language to English
+    switchLanguage('en');
+    
+    // Add scroll effect to navbar
+    let lastScrollTop = 0;
+    const navbar = document.querySelector('.navbar');
+    
+    window.addEventListener('scroll', () => {
+        const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+        
+        if (scrollTop > lastScrollTop && scrollTop > 100) {
+            // Scrolling down
+            navbar.style.transform = 'translateY(-100%)';
+        } else {
+            // Scrolling up
+            navbar.style.transform = 'translateY(0)';
+        }
+        lastScrollTop = scrollTop;
+    });
+});
+
+// Handle window resize for responsive behavior
+window.addEventListener('resize', () => {
+    if (window.innerWidth > 768) {
+        navLinks.classList.remove('active');
+    }
+});
+
+// Intersection Observer for fade-in animations
+const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+};
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+        }
+    });
+}, observerOptions);
+
+// Observe sections for animations
+document.addEventListener('DOMContentLoaded', () => {
+    const sections = document.querySelectorAll('.section');
+    sections.forEach(section => {
+        section.style.opacity = '0';
+        section.style.transform = 'translateY(30px)';
+        section.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+        observer.observe(section);
+    });
+});
